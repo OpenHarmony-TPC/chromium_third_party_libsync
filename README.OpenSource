@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libsync",
+        "License": "Apache-2.0",
+        "License File": "NOTICE",
+        "Version Number": "d29ac04dc81e6b072c091c5b1342a282765ea250",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/aosp/platform/system/core/libsync.git@d29ac04dc81e6b072c091c5b1342a282765ea250",
+        "Description": "第三方软件libsync，Android显式同步辅助库"
+    }
+]
